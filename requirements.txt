@@ -1,0 +1,11 @@
+tensorflow
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+random
+os
+seaborn
+
+kaggle_dataset_link = 'https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset'
